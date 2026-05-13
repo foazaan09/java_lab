@@ -1,6 +1,6 @@
 class name
 {
-    string name;
+    String name;
     void display()
     {
         System.out.println("My name is "+name);

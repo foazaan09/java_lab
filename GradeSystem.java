@@ -1,5 +1,5 @@
 import java.util.*;
-class GradeSystem()
+class GradeSystem
 {
     public static void main(String[]args)
     {

@@ -1,5 +1,5 @@
 import java.util.*;
-class PositiveNegative()
+class PositiveNegative
 {
     public static void main(String[]args)
     {

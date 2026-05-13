@@ -1,5 +1,5 @@
 import java.util.*;
-class OddEven()
+class OddEven
 {
     public static void main(String[]args)
     {

@@ -1,5 +1,5 @@
 import java.util.*;
-class Divisible()
+class Divisible
 {
     public static void main(String[]args)
     {

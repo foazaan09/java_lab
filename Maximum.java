@@ -1,5 +1,5 @@
 import java.util.*;
-class Maximum()
+class Maximum
 {
     public static void main(String[]args)
     {
@@ -18,7 +18,7 @@ class Maximum()
         } 
         else
         {
-            Sysetm.out.println(num3+" is the largest number");
+            System.out.println(num3+" is the largest number");
         }
     }
 }
